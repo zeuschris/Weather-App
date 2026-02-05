@@ -1,0 +1,7 @@
+.app-shell {
+  @apply min-h-screen flex flex-col transition-colors duration-500;
+}
+
+.app-main {
+  @apply flex-grow relative z-10;
+}

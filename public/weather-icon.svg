@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="sunGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD93D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFC93C;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <circle cx="100" cy="100" r="100" fill="url(#skyGradient)"/>
+  
+  <circle cx="100" cy="75" r="35" fill="url(#sunGradient)" opacity="0.9"/>
+  <circle cx="100" cy="75" r="25" fill="#FFF9E6" opacity="0.8"/>
+  
+  <g stroke="#FFD93D" stroke-width="5" stroke-linecap="round" opacity="0.8">
+    <line x1="100" y1="25" x2="100" y2="10"/>
+    <line x1="140" y1="40" x2="150" y2="30"/>
+    <line x1="160" y1="75" x2="175" y2="75"/>
+    <line x1="140" y1="110" x2="150" y2="120"/>
+    <line x1="60" y1="40" x2="50" y2="30"/>
+    <line x1="40" y1="75" x2="25" y2="75"/>
+    <line x1="60" y1="110" x2="50" y2="120"/>
+  </g>
+  
+  <g opacity="0.95">
+    <ellipse cx="100" cy="145" rx="45" ry="28" fill="white"/>
+    <ellipse cx="75" cy="140" rx="30" ry="25" fill="white"/>
+    <ellipse cx="125" cy="140" rx="30" ry="25" fill="white"/>
+    <circle cx="85" cy="135" r="20" fill="white"/>
+    <circle cx="115" cy="135" r="20" fill="white"/>
+  </g>
+</svg>
